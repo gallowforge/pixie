@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 
+{
+# The rest of this script is one group in braces. bash reads a group up to its
+# closing brace before it runs any of it. If the download of this script stops
+# early, the group is incomplete, which is a syntax error, and nothing runs.
+# Without the group, bash would run the part that arrived.
+
 # Copyright 2018- The Pixie Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -244,3 +250,4 @@ cat << EOS
 - Further documentation:
     ${tty_underline}docs.px.dev${tty_reset}
 EOS
+}
